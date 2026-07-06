@@ -1,9 +1,13 @@
 ## Hi, I'm Ananya 👋
 
 🎓 M.Sc. Information Technology
+
 🤖 Interested in Artificial Intelligence & Cyber Security
+
 📄 Published Research Author
+
 💻 Full Stack Developer
+
 🔬 Passionate about Research, Innovation & Learning
 
 ### Current Focus
