@@ -13,14 +13,21 @@
 ### Current Focus
 
 AI Projects
+
 Cyber Security
+
 Data Analytics
+
 Research & Publications
+
 Building Real-World Solutions
 
 ### Featured Projects
 
 🎤 Voice-Based Transaction System
+
 🤖 AI Task Scheduler
+
 🛡️ Network Intrusion Detection System
+
 📊 Power BI Dashboard
